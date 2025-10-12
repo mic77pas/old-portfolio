@@ -5,7 +5,6 @@ import { FaGithub } from "react-icons/fa";
 import { IoIosCloseCircle } from "react-icons/io";
 import { motion } from "framer-motion";
 import ScrollReveal from "@/components/ScrollReveal";
-
 /*
 
 {

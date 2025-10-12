@@ -178,9 +178,9 @@ export default function Home() {
                 gap={32} // spacing between logos
                 pauseOnHover={true}
                 fadeOut={true}
-                fadeOutColor="#25383f"
+                fadeOutColor="#313b37"
                 scaleOnHover={true}
-                className="bg-[#334a52] rounded-xl p-4"
+                className="bg-[#475a51] rounded-xl p-4"
               />
             </div>
 
